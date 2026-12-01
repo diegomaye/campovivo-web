@@ -3,36 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Campo Vivo · Huevos de avícolas uruguayas</title>
-  <meta name="description" content="Campo Vivo: huevos de avícolas uruguayas. Trabajo local, frescura de acá.">
-  <meta name="theme-color" content="#dc2625">
+  <title>CampoVivo · Más natural, alimento sano · Desde 1981</title>
+  <meta name="description" content="Granjas CampoVivo: empresa familiar con más de 45 años produciendo huevo en Uruguay. Huevo fresco de granja, producto nacional, con entrega en todo Montevideo.">
+  <meta name="theme-color" content="#dc2525">
   <link rel="canonical" href="https://campovivo.uy/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_UY">
-  <meta property="og:site_name" content="Campo Vivo">
-  <meta property="og:title" content="Campo Vivo · Huevos de avícolas uruguayas">
-  <meta property="og:description" content="Trabajo local, frescura de acá.">
+  <meta property="og:site_name" content="CampoVivo">
+  <meta property="og:title" content="Granjas CampoVivo · Más natural, alimento sano">
+  <meta property="og:description" content="Empresa familiar con más de 45 años produciendo huevo en Uruguay. Del campo a tu mesa.">
   <meta property="og:url" content="https://campovivo.uy/">
   <meta property="og:image" content="https://campovivo.uy/assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
+  <link rel="icon" type="image/svg+xml" href="assets/img/sello.svg">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Campo Vivo",
+    "name": "CampoVivo",
+    "alternateName": "Granjas CampoVivo",
     "url": "https://campovivo.uy/",
-    "logo": "https://campovivo.uy/assets/img/logo.png",
-    "description": "Huevos de avícolas uruguayas. Trabajo local, frescura de acá.",
+    "logo": "https://campovivo.uy/assets/img/sello.png",
+    "slogan": "Más natural · Alimento sano",
+    "foundingDate": "1981",
+    "email": "hola@campovivo.uy",
+    "telephone": "+598 97 117 514",
+    "areaServed": "Montevideo, Uruguay",
     "sameAs": ["https://www.instagram.com/campovivo.uy/"]
   }
   </script>
@@ -41,175 +47,177 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="#inicio" class="brand" aria-label="Campo Vivo, inicio">
-      <img src="assets/img/logo.png" alt="" width="48" height="48">
-      <span>Campo Vivo</span>
+    <a href="#inicio" class="brand" aria-label="CampoVivo, inicio">
+      <img src="assets/img/sello.svg" alt="" width="52" height="52">
+      <span>CampoVivo</span>
     </a>
     <nav class="nav" aria-label="Secciones">
-      <a href="#nosotros">Nosotros</a>
-      <a href="#campo">Campo</a>
+      <a href="#historia">Historia</a>
+      <a href="#calidad">Calidad</a>
+      <a href="#productos">Productos</a>
       <a href="#recetas">Recetas</a>
-      <a href="#preguntas">Preguntas</a>
-      <a href="#comprar" class="nav-cta">Comprar</a>
+      <a href="#contacto" class="nav-cta">Contacto</a>
     </nav>
   </div>
 </header>
 
 <main id="inicio">
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow">Campo Vivo</p>
-        <h1>Huevos de avícolas uruguayas.</h1>
-        <p class="lead">Trabajo local, frescura de acá. 🌾</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#comprar">Dónde conseguirlos</a>
-          <a class="btn btn-ghost" href="https://www.instagram.com/campovivo.uy/" target="_blank" rel="noopener">Seguinos en Instagram</a>
-        </div>
-        <ul class="badges" aria-label="Lo que nos define">
-          <li>Más natural</li>
-          <li>Alimento sano</li>
-          <li>Producto local</li>
-        </ul>
-      </div>
-      <figure class="hero-media">
-        <img src="assets/img/granja-atardecer.jpg" alt="Gallinas caminando en el pasto frente a un galpón de madera al atardecer" width="640" height="640" fetchpriority="high">
-      </figure>
+  <!-- Portada (igual que la tapa del brochure) -->
+  <section class="cover wrap">
+    <figure class="cover-photo">
+      <img src="assets/img/portada.jpg" alt="Sello CampoVivo, Más natural, desde 1981, sobre gallinas en el campo" width="1600" height="1127" fetchpriority="high">
+    </figure>
+    <div class="cover-red">
+      <p class="kicker kicker-light">Empresa familiar · Más de 45 años</p>
+      <h1>Granjas CampoVivo</h1>
+      <p class="rule-label"><span>Producto nacional</span></p>
     </div>
-  </section>
-
-  <!-- Nosotros -->
-  <section id="nosotros" class="section">
-    <div class="wrap split">
-      <figure class="split-media">
-        <img src="assets/img/mano-huevos.jpg" alt="Una mano juntando huevos del nido de paja" width="640" height="640" loading="lazy">
-      </figure>
-      <div class="split-copy">
-        <p class="eyebrow"><span class="num">01</span> Nosotros</p>
-        <h2>Somos una familia de avícolas uruguayas. Bienvenidos.</h2>
-        <p>Campo Vivo nace del trabajo de todos los días en la granja: las gallinas, el maíz y la juntada de huevos de la mañana y de la tarde.</p>
-        <p>Nos gusta que sepas de dónde viene lo que llega a tu mesa. Por eso lo mostramos todas las semanas.</p>
+    <div class="cover-green">
+      <p class="tagline">Más natural · Alimento sano</p>
+      <p class="cover-sub">Del campo a tu mesa.</p>
+      <div class="actions center">
+        <a class="btn btn-gold" href="#productos">Ver presentaciones</a>
+        <a class="btn btn-outline-light" href="#contacto">Hablemos</a>
       </div>
     </div>
   </section>
 
-  <!-- Campo -->
-  <section id="campo" class="section section-dark">
+  <!-- Nuestra historia -->
+  <section id="historia" class="section">
     <div class="wrap">
-      <header class="section-head">
-        <p class="eyebrow"><span class="num">02</span> Campo</p>
-        <h2>Así es un día en la avícola.</h2>
-      </header>
-      <ol class="day">
-        <li class="day-step">
-          <img src="assets/img/cajon-huevos.jpg" alt="Cajón de madera con huevos marrones junto a una ventana al campo" width="640" height="640" loading="lazy">
-          <h3>A la mañana, maíz</h3>
-          <p>Les tiramos un poco de maíz. Más tarde juntamos los huevos.</p>
+      <p class="kicker">Nuestra historia</p>
+      <h2>De La Jacinta a CampoVivo, 45 años de sabiduría</h2>
+      <p class="intro">Empresa familiar con más de 45 años produciendo huevo en Uruguay. Una historia que nació en una granja de Melilla y que hoy se proyecta en una marca nacional propia: <strong>CampoVivo</strong>.</p>
+
+      <div class="history-media">
+        <figure class="founder">
+          <img src="assets/img/fundador.jpg" alt="Juan Ricardo Maye" width="593" height="618" loading="lazy">
+          <figcaption><strong>Juan Ricardo Maye</strong><br>Fundador de La Jacinta y Super Huevo</figcaption>
+        </figure>
+        <figure class="farm">
+          <img src="assets/img/granja-aerea.jpg" alt="Vista aérea de la granja y los galpones al atardecer" width="1189" height="713" loading="lazy">
+        </figure>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="year">1981</span>
+          <h3>Nacimiento de La Jacinta</h3>
+          <p><strong>Juan Ricardo Maye</strong> y su esposa fundan La Jacinta en <strong>Melilla</strong> y ponen la piedra fundamental de la <strong>empresa familiar</strong>.</p>
         </li>
-        <li class="day-step">
-          <img src="assets/img/yema.jpg" alt="Huevo abierto en un bol con la yema bien naranja" width="640" height="640" loading="lazy">
-          <h3>Mirá el color de esa yema</h3>
-          <p>Ese naranja viene del maíz que come la gallina. Así llega, fresco, a la pascualina de casa.</p>
+        <li>
+          <span class="year">2005</span>
+          <h3>Cofundadores de Super Huevo</h3>
+          <p>Juan Ricardo Maye y sus hijos se alían con <strong>la familia García</strong> y otros avicultores para crear <strong>Super Huevo</strong>, hoy referente del mercado uruguayo.</p>
         </li>
-        <li class="day-step">
-          <img src="assets/img/granja-atardecer.jpg" alt="Gallinas en el pasto al atardecer" width="640" height="640" loading="lazy">
-          <h3>Así termina el día</h3>
-          <p>Las gallinas vuelven al galpón, hacemos la juntada de la tarde y los huevos quedan listos para tu mesa.</p>
+        <li>
+          <span class="year">2025</span>
+          <h3>Nace CampoVivo</h3>
+          <p>Tras la venta de Super Huevo, sus hijos y la familia García crean <strong>CampoVivo</strong>: una marca que consolida décadas de trabajo en la producción de <strong>huevos de calidad seleccionada</strong>.</p>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- Recetas -->
-  <section id="recetas" class="section">
+  <!-- Calidad de origen -->
+  <section id="calidad" class="section section-paper">
     <div class="wrap">
-      <header class="section-head">
-        <p class="eyebrow"><span class="num">03</span> Recetas</p>
-        <h2>Ideas ricas con huevos frescos.</h2>
-      </header>
+      <p class="kicker">Calidad de origen</p>
+      <h2>Cuidamos cada detalle:<br>el grano, el ave, el huevo.</h2>
+
+      <div class="quality-photos">
+        <figure>
+          <img src="assets/img/galpones.jpg" alt="Gallinas dentro de un galpón amplio y luminoso" width="885" height="417" loading="lazy">
+          <figcaption>Galpones amplios y controlados</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/clasificacion.jpg" alt="Personal clasificando huevos en la planta" width="885" height="417" loading="lazy">
+          <figcaption>Clasificación bajo estándares de calidad</figcaption>
+        </figure>
+      </div>
+
+      <ol class="points">
+        <li><h3>Calidad uruguaya</h3><p>Producción <strong>100% nacional</strong>, respaldada por la <strong>sanidad animal</strong> que distingue a Uruguay en el mundo.</p></li>
+        <li><h3>Molienda propia</h3><p>Elaboramos nuestro alimento: <strong>granos controlados</strong>, molienda gruesa y calcio justo para una <strong>cáscara firme</strong>.</p></li>
+        <li><h3>Galpones controlados</h3><p>Galpones <strong>limpios y controlados</strong>, donde la sanidad de las aves es la base de un <strong>huevo higiénico</strong>.</p></li>
+        <li><h3>Clasificación</h3><p><strong>Cada huevo</strong> se clasifica y controla antes de llegar al envase, bajo <strong>estándares de calidad</strong>.</p></li>
+        <li><h3>Trazabilidad SNIG</h3><p>Aves registradas en el <strong>SNIG</strong> (Sistema Nacional de Información Ganadera), con <strong>seguimiento y trazabilidad de cada ave</strong>.</p></li>
+        <li><h3>Crianza en piso</h3><p>Criamos a las <strong>pollitas BB en piso</strong>, desde el primer día <strong>sin estrés</strong>: aves más sanas desde el primer día.</p></li>
+      </ol>
+
+      <p class="banner">Del alimento a la caja, todo pasa por nuestras manos.</p>
+    </div>
+  </section>
+
+  <!-- Respaldo + Productos -->
+  <section id="productos" class="section">
+    <div class="wrap">
+      <div class="backing">
+        <p class="kicker kicker-light">Respaldo en el mercado</p>
+        <h2>Una marca consolidada.</h2>
+        <p>Desde su lanzamiento en 2025, CampoVivo no para de crecer: hoy está en <strong>varias cadenas</strong> y hoteles con altos estándares de calidad, como <strong>Hilton, Hampton y Hard Rock Cafe</strong>, que nos eligen. Además, nos respalda la experiencia de más de 20 años con la marca <strong>Super Huevo</strong>.</p>
+      </div>
+
+      <p class="kicker">Nuestras presentaciones</p>
+      <h2>Huevo fresco de granja,<br>a un clic de cada hogar</h2>
+
+      <div class="facts">
+        <div><h3>Productos</h3><p>Envases de <strong>6, 12, 15 y 30</strong> huevos.</p></div>
+        <div><h3>Capacidad</h3><p><strong>150.000 gallinas</strong> en producción y <strong>200 cajones diarios</strong>.</p></div>
+        <div><h3>Entrega</h3><p>Vehículos propios con entrega en <strong>todo Montevideo</strong>.</p></div>
+      </div>
+
+      <div class="packs">
+        <figure><img src="assets/img/envase-6.jpg" alt="Envase CampoVivo de 6 huevos frescos" width="776" height="513" loading="lazy"><figcaption>Envase x6</figcaption></figure>
+        <figure><img src="assets/img/envase-12.jpg" alt="Envase CampoVivo de 12 huevos frescos" width="775" height="513" loading="lazy"><figcaption>Envase x12</figcaption></figure>
+        <figure><img src="assets/img/envase-15.jpg" alt="Envase CampoVivo de 15 huevos frescos" width="776" height="513" loading="lazy"><figcaption>Envase x15</figcaption></figure>
+        <figure><img src="assets/img/envase-30.jpg" alt="Envase CampoVivo de 30 huevos frescos" width="775" height="513" loading="lazy"><figcaption>Envase x30</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recetas (Instagram) -->
+  <section id="recetas" class="section section-paper">
+    <div class="wrap">
+      <p class="kicker">Recetas</p>
+      <h2>Ideas ricas con huevos frescos.</h2>
       <div class="recipes">
         <article class="recipe">
           <img src="assets/img/tortilla.jpg" alt="Tortilla de papas en sartén de hierro" width="640" height="640" loading="lazy">
-          <div class="recipe-body">
-            <h3>Tortilla de papas</h3>
-            <p>Huevo, papas y la sartén de hierro. Un rato en el fuego y a la mesa, con mate.</p>
-          </div>
+          <div class="recipe-body"><h3>Tortilla de papas</h3><p>Huevo, papas y la sartén de hierro. Un rato en el fuego y a la mesa, con mate.</p></div>
         </article>
         <article class="recipe">
-          <img src="assets/img/tostada-palta.jpg" alt="Tostada de pan de campo con palta y dos huevos fritos" width="640" height="640" loading="lazy">
-          <div class="recipe-body">
-            <h3>Tostada con palta y huevo</h3>
-            <p>Pan de campo tostado, palta y dos huevos a la plancha con la yema blandita.</p>
-          </div>
+          <img src="assets/img/tostada-palta.jpg" alt="Tostada con palta y dos huevos fritos" width="640" height="640" loading="lazy">
+          <div class="recipe-body"><h3>Tostada con palta y huevo</h3><p>Pan de campo tostado, palta y dos huevos a la plancha con la yema blandita.</p></div>
         </article>
         <article class="recipe">
-          <img src="assets/img/revuelto.jpg" alt="Huevos revueltos con pan, tomates cherry y mate" width="640" height="640" loading="lazy">
-          <div class="recipe-body">
-            <h3>Revuelto de domingo</h3>
-            <p>Huevos revueltos con ciboulette, pan con manteca, unos tomates y el mate al lado.</p>
-          </div>
+          <img src="assets/img/revuelto.jpg" alt="Huevos revueltos con pan, tomates y mate" width="640" height="640" loading="lazy">
+          <div class="recipe-body"><h3>Revuelto de domingo</h3><p>Huevos revueltos con ciboulette, pan con manteca, unos tomates y el mate al lado.</p></div>
         </article>
         <article class="recipe">
           <img src="assets/img/flan.jpg" alt="Flan casero con caramelo y dulce de leche" width="640" height="640" loading="lazy">
-          <div class="recipe-body">
-            <h3>Flan casero</h3>
-            <p>El postre de siempre, con caramelo y una buena cucharada de dulce de leche.</p>
-          </div>
+          <div class="recipe-body"><h3>Flan casero</h3><p>El postre de siempre, con caramelo y una buena cucharada de dulce de leche.</p></div>
         </article>
       </div>
+      <p class="more"><a href="https://www.instagram.com/campovivo.uy/" target="_blank" rel="noopener">Más recetas en @campovivo.uy →</a></p>
     </div>
   </section>
 
-  <!-- Preguntas -->
-  <section id="preguntas" class="section section-cream">
-    <div class="wrap narrow">
-      <header class="section-head">
-        <p class="eyebrow"><span class="num">04</span> Preguntas</p>
-        <h2>Preguntanos lo que quieras.</h2>
-      </header>
-      <div class="faq">
-        <details>
-          <summary>¿De dónde vienen los huevos?</summary>
-          <p>De avícolas uruguayas. Trabajo local, frescura de acá.</p>
-        </details>
-        <details>
-          <summary>¿Por qué la yema es tan naranja?</summary>
-          <p>Por el maíz que come la gallina. Se nota en el color y en el sabor.</p>
-        </details>
-        <details>
-          <summary>¿Dónde los puedo comprar?</summary>
-          <p>Muy pronto te contamos dónde conseguirlos. Seguinos en Instagram para enterarte primero.</p>
-        </details>
-        <details>
-          <summary>Tengo otra pregunta</summary>
-          <p>Escribinos por mensaje directo en <a href="https://ig.me/m/campovivo.uy" target="_blank" rel="noopener">Instagram</a> y te respondemos.</p>
-        </details>
+  <!-- Contacto -->
+  <section id="contacto" class="section contact">
+    <div class="wrap contact-inner">
+      <div>
+        <p class="kicker kicker-light">Hablemos</p>
+        <h2>¿Querés CampoVivo en tu negocio o en tu casa?</h2>
+        <p>Escribinos o llamanos y te contamos cómo recibir nuestros huevos.</p>
+        <ul class="contact-list">
+          <li><span>Teléfono</span><a href="tel:+59897117514">097 117 514</a></li>
+          <li><span>Email</span><a href="mailto:hola@campovivo.uy">hola@campovivo.uy</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/campovivo.uy/" target="_blank" rel="noopener">@campovivo.uy</a></li>
+        </ul>
       </div>
-    </div>
-  </section>
-
-  <!-- Clientes -->
-  <section id="clientes" class="section">
-    <div class="wrap narrow center">
-      <p class="eyebrow"><span class="num">05</span> Clientes</p>
-      <h2>Tu mesa con Campo Vivo.</h2>
-      <p class="lead-dark">Cociná con nuestros huevos, sacale una foto y etiquetanos en <a href="https://www.instagram.com/campovivo.uy/" target="_blank" rel="noopener">@campovivo.uy</a> con <strong>#CampoVivo</strong>.</p>
-    </div>
-  </section>
-
-  <!-- Comprar -->
-  <section id="comprar" class="section section-red">
-    <div class="wrap narrow center">
-      <img class="comprar-logo" src="assets/img/logo.png" alt="Logo de Campo Vivo: Más natural, alimento sano" width="140" height="140" loading="lazy">
-      <p class="eyebrow eyebrow-light"><span class="num">06</span> Comprar</p>
-      <h2>Muy pronto te contamos dónde conseguirlos.</h2>
-      <p>Seguinos para enterarte primero de los puntos de venta.</p>
-      <div class="actions center">
-        <a class="btn btn-yellow" href="https://www.instagram.com/campovivo.uy/" target="_blank" rel="noopener">Seguir a @campovivo.uy</a>
-        <a class="btn btn-outline-light" href="https://ig.me/m/campovivo.uy" target="_blank" rel="noopener">Escribinos</a>
-      </div>
+      <img class="contact-seal" src="assets/img/sello.svg" alt="Sello CampoVivo: Más natural, desde 1981" width="280" height="280" loading="lazy">
     </div>
   </section>
 
@@ -218,11 +226,11 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="brand brand-footer">
-      <img src="assets/img/logo.png" alt="" width="40" height="40" loading="lazy">
-      <span>Campo Vivo</span>
+      <img src="assets/img/sello.svg" alt="" width="44" height="44" loading="lazy">
+      <span>CampoVivo</span>
     </div>
-    <p>Huevos de avícolas uruguayas · <a href="https://www.instagram.com/campovivo.uy/" target="_blank" rel="noopener">@campovivo.uy</a></p>
-    <p class="fine">Imágenes ilustrativas. © <span id="year">2026</span> Campo Vivo.</p>
+    <p>Más natural · Alimento sano · Montevideo, Uruguay</p>
+    <p class="fine">Imágenes ilustrativas. © <span id="year">2026</span> CampoVivo.</p>
   </div>
 </footer>
 

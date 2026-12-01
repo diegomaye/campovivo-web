@@ -1,6 +1,6 @@
 # campovivo.uy
 
-Landing de **Campo Vivo**: huevos de avícolas uruguayas. Trabajo local, frescura de acá.
+Sitio de **Granjas CampoVivo**: más natural, alimento sano. Empresa familiar desde 1981.
 
 Sitio estático (HTML + CSS, sin build) publicado con **GitHub Pages**. Costo de hosting: $0.
 
@@ -39,4 +39,4 @@ DNS (Cloudflare u otro proveedor), registros en modo "DNS only":
 
 Después: Settings → Pages → Custom domain = `campovivo.uy` → Enforce HTTPS.
 
-Las imágenes son ilustrativas (las mismas de la cuenta de Instagram @campovivo.uy).
+Contenido, logo (sello vectorial), colores y tipografías (Fraunces + Work Sans) tomados del manual de marca y del brochure CampoVivo – PedidosYa (final, dic 2026). Recetas de @campovivo.uy. Imágenes ilustrativas.
