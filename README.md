@@ -39,4 +39,4 @@ DNS (Cloudflare u otro proveedor), registros en modo "DNS only":
 
 Después: Settings → Pages → Custom domain = `campovivo.uy` → Enforce HTTPS.
 
-Contenido, logo (sello vectorial), colores y tipografías (Fraunces + Work Sans) tomados del manual de marca y del brochure CampoVivo – PedidosYa (final, dic 2026). Recetas de @campovivo.uy. Imágenes ilustrativas.
+Contenido, logo (sello vectorial), colores y tipografías tomados del manual de marca; datos del brochure CampoVivo – PedidosYa (final, dic 2026). Recetas de @campovivo.uy. Imágenes ilustrativas.
