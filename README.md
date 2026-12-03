@@ -24,7 +24,7 @@ Para verlo local: `python3 -m http.server 8000` y abrir http://localhost:8000
 ## Dominio campovivo.uy y HTTPS
 
 ```
-navegador ──HTTPS──> CloudFront (E3AT0RL8V6CVNJ, cert ACM) ──HTTP──> GitHub Pages (diegomaye.github.io)
+navegador ──HTTPS──> CloudFront (E3AT0RL8V6CVNJ, cert ACM) ──HTTP──> GitHub Pages (migranja.github.io)
 ```
 
 - DNS: Route 53, zona `Z024591726D1PRVCFETTP`. `campovivo.uy` y `www` son alias A/AAAA a `dnplp6dxwi204.cloudfront.net`.
